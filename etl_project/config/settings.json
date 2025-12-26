@@ -1,0 +1,5 @@
+{
+"input_path": "etl_project/data/input/input_file.csv",
+"output_path": "etl_project/data/output/output_file.csv",
+"log_path": "logs/etl.log"
+}
